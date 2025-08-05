@@ -1,0 +1,482 @@
+[2025-06-15T15:04:14.493924] [INFO] Starting server on http://localhost:8000
+[2025-06-15T15:04:15.818321] [INFO] Server is running...
+[2025-06-15T15:06:39.354505] [INFO] GET /currencies
+[2025-06-15T15:06:39.368471] [EXCEPTION] Failed to fetch all currencies
+[2025-06-15T15:06:39.372547] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\currency.py", line 12, in get_all_currencies
+    cursor = conn.cursor()
+             ^^^^^^^^^^^^^
+TypeError: 'sqlite3.Cursor' object is not callable
+
+[2025-06-15T15:06:39.372547] [EXCEPTION] Unexpected server error
+[2025-06-15T15:06:39.374976] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\currency.py", line 12, in get_all_currencies
+    cursor = conn.cursor()
+             ^^^^^^^^^^^^^
+TypeError: 'sqlite3.Cursor' object is not callable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\api\router.py", line 23, in handle_request
+    currencies = CurrencyService.get_all_currencies()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\currency.py", line 19, in get_all_currencies
+    raise RuntimeError(f"Database error: {e}")
+RuntimeError: Database error: 'sqlite3.Cursor' object is not callable
+
+[2025-06-15T15:30:30.772544] [INFO] Starting server on http://localhost:8000
+[2025-06-15T15:30:32.089944] [INFO] Server is running...
+[2025-06-15T15:30:46.415810] [INFO] GET /currencies
+
+
+[2025-06-15T15:31:59.187364] [INFO] GET /currencies
+
+
+[2025-06-15T15:36:44.248507] [INFO] GET /currencies
+
+
+[2025-06-15T15:36:45.694800] [INFO] GET /currencies
+
+
+[2025-06-15T15:36:46.459604] [INFO] GET /currencies
+
+
+[2025-06-15T15:36:48.977206] [INFO] GET /currencies
+
+
+[2025-06-15T15:39:12.649070] [INFO] GET /currencies
+
+
+[2025-06-15T15:39:13.946682] [INFO] GET /currencies
+
+
+[2025-06-15T15:42:44.793121] [INFO] GET /currencies
+
+
+[2025-06-15T15:44:43.303784] [INFO] GET /currencies
+
+
+[2025-06-15T15:44:44.319370] [INFO] GET /currencies
+
+
+[2025-06-15T15:44:48.950878] [INFO] GET /currencies
+
+
+[2025-06-15T15:44:49.963061] [INFO] GET /currencies
+
+
+[2025-06-15T15:44:51.217198] [INFO] GET /currencies
+
+
+[2025-06-15T15:49:57.514370] [INFO] GET /currencies
+
+
+[2025-06-15T15:56:29.705601] [INFO] GET /currencies
+
+
+[2025-06-15T15:59:19.216183] [INFO] GET /currency/USD
+
+
+[2025-06-15T15:59:19.222919] [EXCEPTION] Failed to fetch currency by code: USD
+
+
+[2025-06-15T15:59:19.226976] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\currency.py", line 25, in get_currency_by_code
+    cursor = conn.cursor()
+             ^^^^^^^^^^^^^
+TypeError: 'sqlite3.Cursor' object is not callable
+
+[2025-06-15T15:59:19.227834] [EXCEPTION] Unexpected server error
+[2025-06-15T15:59:19.228841] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\currency.py", line 25, in get_currency_by_code
+    cursor = conn.cursor()
+             ^^^^^^^^^^^^^
+TypeError: 'sqlite3.Cursor' object is not callable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\api\router.py", line 33, in handle_request
+    code = parts[1].upper()
+               ^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\currency.py", line 34, in get_currency_by_code
+    raise RuntimeError(f"Database error: {e}")
+RuntimeError: Database error: 'sqlite3.Cursor' object is not callable
+
+[2025-06-15T16:15:21.794748] [INFO] GET /currency/USD
+
+
+[2025-06-15T16:15:21.795793] [EXCEPTION] Failed to fetch currency by code: USD
+
+
+[2025-06-15T16:15:21.796748] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\currency.py", line 25, in get_currency_by_code
+    cursor = conn.cursor()
+             ^^^^^^^^^^^^^
+TypeError: 'sqlite3.Cursor' object is not callable
+
+[2025-06-15T16:15:21.797746] [EXCEPTION] Unexpected server error
+[2025-06-15T16:15:21.798752] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\currency.py", line 25, in get_currency_by_code
+    cursor = conn.cursor()
+             ^^^^^^^^^^^^^
+TypeError: 'sqlite3.Cursor' object is not callable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\api\router.py", line 33, in handle_request
+    code = parts[1].upper()
+               ^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\currency.py", line 34, in get_currency_by_code
+    raise RuntimeError(f"Database error: {e}")
+RuntimeError: Database error: 'sqlite3.Cursor' object is not callable
+
+[2025-06-15T16:15:43.269910] [INFO] POST /exchange
+
+
+[2025-06-29T20:24:29.965005] [INFO] Starting server on http://localhost:8000
+[2025-06-29T20:24:31.301243] [INFO] Server is running...
+[2025-06-29T20:27:56.037414] [INFO] REQUEST: POST /currencies
+
+
+[2025-06-29T20:28:27.543474] [INFO] REQUEST: POST /currency/USD
+
+
+[2025-06-29T20:28:30.506211] [INFO] REQUEST: POST /currency/USD
+
+
+[2025-06-29T20:29:04.867689] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-14T21:12:44.320459] [INFO] Starting server on http://localhost:8000
+[2025-07-14T21:12:45.651814] [INFO] Server is running...
+[2025-07-14T21:27:04.115857] [INFO] REQUEST: GET /exchange
+import os
+from config import DATABASE_PATH
+
+SQL_FILE_PATH = os.path.join("database", "schema.sql")
+
+def initialize_db_from_file(db_path: str, sql_file_path: str):
+    
+[2025-07-14T21:27:55.835798] [INFO] REQUEST: GET /EUR
+import os
+from config import DATABASE_PATH
+
+SQL_FILE_PATH = os.path.join("database", "schema.sql")
+
+def initialize_db_from_file(db_path: str, sql_file_path: str):
+    
+[2025-07-14T21:28:09.296082] [INFO] REQUEST: GET /Currency/EUR
+import os
+from config import DATABASE_PATH
+
+SQL_FILE_PATH = os.path.join("database", "schema.sql")
+
+def initialize_db_from_file(db_path: str, sql_file_path: str):
+    
+[2025-07-14T21:28:58.881806] [INFO] REQUEST: GET /currencies
+import os
+from config import DATABASE_PATH
+
+SQL_FILE_PATH = os.path.join("database", "schema.sql")
+
+def initialize_db_from_file(db_path: str, sql_file_path: str):
+    
+[2025-07-14T21:29:48.040693] [INFO] REQUEST: POST /exchange
+import os
+from config import DATABASE_PATH
+
+SQL_FILE_PATH = os.path.join("database", "schema.sql")
+
+def initialize_db_from_file(db_path: str, sql_file_path: str):
+    
+[2025-07-16T22:22:55.468605] [INFO] Starting server on http://localhost:8000
+[2025-07-16T22:22:56.792956] [INFO] Server is running...
+[2025-07-16T22:23:04.808123] [INFO] REQUEST: GET /exchange
+
+
+[2025-07-16T22:25:58.548774] [INFO] REQUEST: GET /currencies
+
+
+[2025-07-16T22:26:27.626915] [INFO] REQUEST: GET /exchangeRates
+
+
+[2025-07-16T22:29:45.525903] [INFO] REQUEST: GET /exchangeRates
+
+
+[2025-07-16T22:29:47.355840] [INFO] REQUEST: GET /exchangeRates
+
+
+[2025-07-16T22:30:06.146817] [INFO] REQUEST: GET /exchange
+
+
+[2025-07-16T22:30:07.616908] [INFO] REQUEST: GET /exchange
+
+
+[2025-07-16T22:33:30.349521] [INFO] REQUEST: GET /exchange
+
+
+[2025-07-16T22:34:15.261807] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:34:16.413433] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:34:30.745473] [INFO] REQUEST: POST /exchange/
+
+
+[2025-07-16T22:34:42.945272] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:37:45.924361] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:41:28.051859] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:44:46.077140] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:44:49.528623] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:46:35.186882] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:47:16.511554] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:48:37.142985] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:49:36.543295] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:51:47.359839] [INFO] REQUEST: GET /currencies
+
+
+[2025-07-16T22:51:49.478883] [INFO] REQUEST: GET /currencies
+
+
+[2025-07-16T22:51:53.566788] [INFO] REQUEST: GET /currencies
+
+
+[2025-07-16T22:51:55.839365] [INFO] REQUEST: GET /currencies
+
+
+[2025-07-16T22:51:56.274259] [INFO] REQUEST: GET /currencies
+
+
+[2025-07-16T22:52:56.026666] [INFO] REQUEST: POST /exchange
+
+
+[2025-07-16T22:54:07.058172] [INFO] REQUEST: POST /exchange
+[2025-07-16T22:54:37.442713] [INFO] REQUEST: POST /exchange
+[2025-07-16T22:59:05.339040] [INFO] REQUEST: POST /exchange
+[2025-07-16T23:00:39.262399] [INFO] REQUEST: POST /exchange
+[2025-07-16T23:00:39.265415] [EXCEPTION] ExchangeService.convert() failed
+[2025-07-16T23:00:39.287984] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 10, in convert
+    with get_db_connection() as db:
+         ^^^^^^^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\database\connector.py", line 37, in get_db_connection
+    return Database()
+           ^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\database\connector.py", line 6, in __init__
+    self.conn = sqlite3.connect(db_path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: unable to open database file
+
+[2025-07-16T23:00:39.287984] [EXCEPTION] Unexpected server error
+[2025-07-16T23:00:39.288984] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 10, in convert
+    with get_db_connection() as db:
+         ^^^^^^^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\database\connector.py", line 37, in get_db_connection
+    return Database()
+           ^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\database\connector.py", line 6, in __init__
+    self.conn = sqlite3.connect(db_path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: unable to open database file
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\api\router.py", line 47, in handle_request
+    dto = ExchangeRequestDTO.from_dict(data)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 43, in convert
+    raise RuntimeError(f"Database error: {e}")
+RuntimeError: Database error: unable to open database file
+
+[2025-07-16T23:11:05.296112] [INFO] Starting server on http://localhost:8000
+[2025-07-16T23:11:06.635641] [INFO] Server is running...
+[2025-07-16T23:11:59.138697] [INFO] REQUEST: POST /exchange
+[2025-07-16T23:11:59.152184] [EXCEPTION] ExchangeService.convert() failed
+[2025-07-16T23:11:59.155260] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 14, in convert
+    cursor.execute(CURRENCY_SELECT_BY_CODE, (from_code,))
+sqlite3.DatabaseError: file is not a database
+
+[2025-07-16T23:11:59.155260] [EXCEPTION] Unexpected server error
+[2025-07-16T23:11:59.156360] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 14, in convert
+    cursor.execute(CURRENCY_SELECT_BY_CODE, (from_code,))
+sqlite3.DatabaseError: file is not a database
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\api\router.py", line 48, in handle_request
+    result = ExchangeService.convert(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 43, in convert
+    raise RuntimeError(f"Database error: {e}")
+RuntimeError: Database error: file is not a database
+
+[2025-07-16T23:12:11.673761] [INFO] REQUEST: POST /exchange
+[2025-07-16T23:12:11.674775] [EXCEPTION] ExchangeService.convert() failed
+[2025-07-16T23:12:11.675763] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 14, in convert
+    cursor.execute(CURRENCY_SELECT_BY_CODE, (from_code,))
+sqlite3.DatabaseError: file is not a database
+
+[2025-07-16T23:12:11.675763] [EXCEPTION] Unexpected server error
+[2025-07-16T23:12:11.676762] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 14, in convert
+    cursor.execute(CURRENCY_SELECT_BY_CODE, (from_code,))
+sqlite3.DatabaseError: file is not a database
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\api\router.py", line 48, in handle_request
+    result = ExchangeService.convert(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 43, in convert
+    raise RuntimeError(f"Database error: {e}")
+RuntimeError: Database error: file is not a database
+
+[2025-07-21T21:40:48.210239] [INFO] Starting server on http://localhost:8000
+[2025-07-21T21:40:49.600295] [INFO] Server is running...
+[2025-07-21T21:48:33.187014] [INFO] REQUEST: POST /exchange
+[2025-07-21T21:48:33.198772] [EXCEPTION] ExchangeService.convert() failed
+[2025-07-21T21:48:33.211101] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 14, in convert
+    cursor.execute(CURRENCY_SELECT_BY_CODE, (from_code,))
+sqlite3.DatabaseError: file is not a database
+
+[2025-07-21T21:48:33.211101] [EXCEPTION] Unexpected server error
+[2025-07-21T21:48:33.220076] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 14, in convert
+    cursor.execute(CURRENCY_SELECT_BY_CODE, (from_code,))
+sqlite3.DatabaseError: file is not a database
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\api\router.py", line 48, in handle_request
+    result = ExchangeService.convert(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 43, in convert
+    raise RuntimeError(f"Database error: {e}")
+RuntimeError: Database error: file is not a database
+
+[2025-07-21T21:52:17.161130] [INFO] REQUEST: POST /currencies
+[2025-07-21T21:55:09.440930] [INFO] REQUEST: POST /exchange
+[2025-07-21T21:55:09.440930] [EXCEPTION] ExchangeService.convert() failed
+[2025-07-21T21:55:09.441935] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 14, in convert
+    cursor.execute(CURRENCY_SELECT_BY_CODE, (from_code,))
+sqlite3.DatabaseError: file is not a database
+
+[2025-07-21T21:55:09.441935] [EXCEPTION] Unexpected server error
+[2025-07-21T21:55:09.442921] [TRACEBACK] Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 14, in convert
+    cursor.execute(CURRENCY_SELECT_BY_CODE, (from_code,))
+sqlite3.DatabaseError: file is not a database
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\IT\Projects\Currency_app\Exchange_app\api\router.py", line 48, in handle_request
+    result = ExchangeService.convert(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IT\Projects\Currency_app\Exchange_app\services\exchange.py", line 43, in convert
+    raise RuntimeError(f"Database error: {e}")
+RuntimeError: Database error: file is not a database
+
+[2025-07-21T22:02:15.929346] [INFO] Starting server on http://localhost:8000
+[2025-07-21T22:02:17.272915] [INFO] Server is running...
+[2025-07-21T22:02:46.839656] [INFO] REQUEST: GET /currencies
+[2025-07-21T22:03:29.147325] [INFO] REQUEST: POST /exchange
+content-type: application/json
+[2025-07-21T22:03:39.166095] [INFO] REQUEST: POST /exchange
+
+[2025-07-21T22:04:45.891105] [INFO] REQUEST: POST /exchange
+
+[2025-07-21T22:04:56.792119] [INFO] REQUEST: POST /exchange
+content-type: application/json
+[2025-07-21T22:04:59.918161] [INFO] REQUEST: POST /exchange
+content-type: application/json
+[2025-07-21T22:05:57.109327] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:06:07.969751] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:06:56.190502] [INFO] Starting server on http://localhost:8000
+[2025-07-21T22:06:57.514295] [INFO] Server is running...
+[2025-07-21T22:07:02.626907] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:07:30.976181] [INFO] Starting server on http://localhost:8000
+[2025-07-21T22:07:32.298214] [INFO] Server is running...
+[2025-07-21T22:07:36.689225] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:08:01.454693] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:11:23.478743] [INFO] Starting server on http://localhost:8000
+[2025-07-21T22:11:24.805063] [INFO] Server is running...
+[2025-07-21T22:11:30.492460] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:46:08.910548] [INFO] Starting server on http://localhost:8000
+[2025-07-21T22:46:10.242187] [INFO] Server is running...
+[2025-07-21T22:46:34.749687] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:46:37.161265] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:46:56.475305] [INFO] REQUEST: POST /exchange
+
+[2025-07-21T22:48:15.344252] [INFO] REQUEST: POST /exchange
+
+[2025-07-21T22:48:51.095349] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:54:12.753041] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:54:15.814844] [INFO] REQUEST: GET /currencies
+
+[2025-07-21T22:54:40.703599] [INFO] REQUEST: POST /exchange
+
+[2025-07-21T22:56:29.212579] [INFO] REQUEST: POST /exchange
+[2025-07-21T22:56:43.313080] [INFO] REQUEST: POST /currencies
+[2025-07-21T22:56:49.365284] [INFO] REQUEST: GET /currencies
+[2025-07-21T23:16:56.124146] [INFO] REQUEST: GET /exchangerates
+[2025-07-21T23:17:06.383501] [INFO] REQUEST: GET /currencies
+[2025-07-21T23:19:07.691596] [INFO] REQUEST: GET /exchange/usdeur
+[2025-07-21T23:19:31.126646] [INFO] REQUEST: POST /exchange/usdeur
+[2025-07-21T23:19:36.439487] [INFO] REQUEST: POST /exchange
+[2025-07-21T23:20:24.623114] [INFO] REQUEST: PATCH /exchange
+[2025-08-05T10:02:23.113803] [INFO] Starting server on http://localhost:8000
+[2025-08-05T10:02:24.557243] [INFO] Server is running...
+[2025-08-05T10:02:29.473240] [INFO] REQUEST: GET /currencies
+[2025-08-05T10:03:24.288434] [INFO] REQUEST: GET /currency
+[2025-08-05T10:03:35.557454] [INFO] REQUEST: GET /currency
+[2025-08-05T10:03:51.629046] [INFO] REQUEST: POST /exchange
+[2025-08-05T10:05:56.800899] [INFO] REQUEST: GET /currencies/jpy
+[2025-08-05T10:07:04.253071] [INFO] REQUEST: POST /exchange
+[2025-08-05T22:08:59.812930] [INFO] Starting server on http://localhost:8000
+[2025-08-05T22:09:01.129457] [INFO] Server is running...
+[2025-08-05T23:08:28.342334] [INFO] REQUEST: POST /exchange
+[2025-08-05T23:09:19.190305] [INFO] REQUEST: GET /exchange
+[2025-08-05T23:09:19.252427] [INFO] REQUEST: GET /favicon.ico
